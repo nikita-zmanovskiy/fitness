@@ -1,0 +1,16 @@
+.avatar {
+  margin-top: 20px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transform: translateY(20px);
+}
+
+@media (max-width: 500px) {
+  .avatar {
+    width: 72px;
+    height: 72px;
+  }
+} 

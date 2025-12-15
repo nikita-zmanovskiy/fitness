@@ -1,0 +1,67 @@
+.friends__activity {
+  margin-top: 20px;
+}
+.friends__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 30px;
+}
+.friends__title h6 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #040415;
+  margin: 0;
+}
+.friend__activity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 30px;
+  padding: 15px;	
+	border: 1px solid #ebebeb;
+  border-radius: 35px;
+}
+.person__wrapper {
+  display: flex;
+  align-items: center;
+}
+.person__wrapper img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+.person__target p:first-child {
+  font-weight: 600;
+  font-size: 14px;
+  color: #040415;
+  margin: 0;
+}
+.person__target p {
+  font-size: 12px;
+  color: #7F7F7F;
+  text-align: start;
+  margin: 2px 0 0 0;
+}
+.person__steps {
+  display: flex;
+  align-items: center;
+  color: #000000;
+  font-weight: 600;
+  font-size: 14px;
+}
+.person__steps svg {
+  margin-right: 8px;
+}
+.person__steps p {
+  margin: 0;
+}
+@media (max-width: 500px) {
+  .friends__title {
+    margin: 0 10px;
+  }
+  .friend__activity {
+    margin: 20px 10px;
+  }
+} 

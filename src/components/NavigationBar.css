@@ -1,0 +1,18 @@
+.navigation-bar {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 20px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+@media (max-width: 500px) {
+  .navigation-bar {
+    width: 98%;
+    top: 10px;
+  }
+} 

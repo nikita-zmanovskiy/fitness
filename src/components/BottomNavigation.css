@@ -1,0 +1,92 @@
+.nav {
+  overflow: visible !important;
+  position: relative;
+  margin-top: 40px;
+}
+.wrapper__nav > svg {
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  right: 0;
+  z-index: -1;
+ 
+}
+.wrapper__nav {
+	display: flex;
+	justify-content: center;
+}
+.nav__home {
+  position: relative;
+  bottom: -25px;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  max-width: 428px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px 40px 40px;
+}
+.nav__home button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #040415;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+.nav__start { 
+	transform: translate(2px, -20px);
+	box-shadow: 0px 0px 20px 2px rgba(0, 255, 64, 0.473) !important;
+	background-color: #65CF58 !important;
+
+}
+
+.home__active {
+  color: #65CF58 !important;
+  font-weight: 600 !important;
+}
+.home__active svg path {
+	stroke: #65CF58 !important;
+ 
+}
+.nav__home svg {
+	transition: .5s ease all;
+}
+.home__active > div {
+  width: 4px;
+  height: 4px;
+  background-color: #65CF58;
+  border-radius: 50%;
+  margin-top: 4px;
+}
+.nav__start {
+  width: 60px !important;
+  height: 60px !important;
+ 
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+ 
+}
+.nav__start svg {
+  width: 30px;
+  height: 30px;
+}
+@media (max-width: 500px) {
+  .nav__home {
+    padding: 15px 20px 30px 20px;
+  }
+  .nav__start {
+    width: 50px !important;
+    height: 50px !important;
+  }
+  .nav__start svg {
+    width: 25px;
+    height: 25px;
+  }
+} 

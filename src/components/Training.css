@@ -1,0 +1,126 @@
+.wrapper__traning {
+	background-color: black;
+	height: 100vh;
+	padding: 30px 20px;
+}
+.back__trainig {
+	background-color: #fff;
+}
+.training__title h6 {
+	color: #fff;
+	font-size: 18px;
+	font-weight: 600;
+ 
+}
+.training__title h6 span {
+	font-weight: 300;
+	color: #74D366;
+}
+.training__title {
+	display: flex;
+	align-items: center;
+	
+	justify-content: space-between;
+}
+.plan__trainig {
+	min-height: 100vh;
+}
+.steps__wrapper .friends__activity {
+	margin-bottom: 100px;
+}
+.item__plan {
+	background-color: #fff;
+	border-radius:23px;
+	
+	position: relative;
+}
+.plan__trainig > h6 {
+	color: #fff;
+	margin-top: 20px;
+	margin-bottom: 20px;
+	font-size: 18px;
+	font-weight: 300;
+}
+.item__plan img {
+	width: 100%;
+	max-height: 200px;
+	object-fit: cover;
+	border-radius: 20px;
+}
+.item__plan h6 {
+	position: absolute;
+	z-index: 10;
+	left: 20px;
+	font-size: 20px;
+	z-index: 0;
+	color: #fff;
+	bottom: 45px;
+}
+.wrapper__more {
+	margin-top: 0;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.more__description {
+	width: 100%;
+	color: #fff;
+	padding: 0 20px 20px 20px;
+}
+.more__description span {
+	color: #74D366;
+	margin-left: 5px;
+}
+.more__description h6 {
+	font-size: 20px;
+}
+.more__description p {
+	font-size: 14px;
+}
+.more__image {
+	max-width: 330px;
+	width: 100%;
+	height: 100%;
+	border-radius: 20px;
+	max-height: 200px;
+	object-fit: cover;
+}
+.item__plan p {
+	padding: 6px 20px;
+	font-size: 14px;
+	font-weight: 500;
+}
+.description {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.description__green {
+	color: #74D366;
+	font-weight: 600;
+}
+.title__description {
+	display: flex;
+	flex-direction: column;
+	
+}
+.title__description p {
+	max-width:250px;
+	text-align: end;
+	color: #868686;
+	font-size: 13px;
+}
+.title__description h6 {
+	text-align: end;
+
+}
+.wrapper__traning {
+	padding-bottom: 150px;
+	height: auto;
+	min-height: 100vh; 
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+}	

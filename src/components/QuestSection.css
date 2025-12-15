@@ -1,0 +1,157 @@
+.quest__wrapper {
+ 
+  overflow: visible !important;
+  position: relative;
+ 
+ 
+  border-radius: 24px;
+  margin-top: 40px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.dot div{
+	width: 13px;
+	height: 5px;
+	background-color: #FAB4F666;
+	margin-left: 5px;
+	border-radius: 10px;
+}
+.dot div:first-child {
+	margin-left: 0 !important;
+}
+.dot div.active {
+  background-color: #fab4f6;
+  width: 13px;
+  height: 5px;
+}
+.ques {
+	font-size: 24px;
+	font-weight: 600;
+	text-align: center;
+	max-width: 300px;
+	margin-bottom: 15px;
+}
+.ques span {
+	color: #f9b8ff;
+	font-weight: 600;
+
+}
+.quest__wrapper .loader {
+	margin-top: 60px;
+	color: #65CF58;
+}
+.desc {
+	font-size: 15px;
+	color: #9B9B9B;
+	text-align: center;
+	margin-top: 0;
+	max-width: 300px;
+}
+.ques__items input {
+	outline: none;
+	padding: 19px;
+	font-size: 20px;
+	border: 2px solid #dfdfdf;
+	border-radius: 30px;
+	margin-bottom: 20px;
+}
+.ques__items {
+	margin-top: 10px;
+	width: 90%;
+	overflow: visible !important;
+}
+.error__select {
+	color: red;
+	margin-top: 20px;
+ }
+ 
+ 
+.ques__items > div {
+	border: 2px solid #dfdfdf;
+	border-radius: 30px;
+	margin-bottom: 30px; 
+	display: flex;
+	align-items: center;
+	justify-content: center;
+		 overflow: visible !important;
+	font-size: 12px;
+	height: 72px;
+}
+.ques__items > div p {
+		 font-weight: 500;
+		 text-align: center;
+		 padding: 10px;
+ 
+}
+.active__ques {
+	overflow: visible !important;
+	color: #65CF58;
+	position: relative;
+	border-color: #65cf58 !important;
+}
+.active__select {
+	position: absolute;
+	right: 0;
+	top: -6px;
+	background-color: #65CF58;
+	height: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	border-radius: 20px;
+}
+.back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e0e0e0;
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+}
+.nav__ques {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+}
+.select {
+	background-color: #65CF58;
+	border: none;
+	padding: 5px 50px;
+	color: #000;
+	height: 56px;
+	border-radius: 30px;
+}
+.select p {
+	font-weight: 700;
+}
+  
+
+
+
+@media (max-width: 500px) {
+  .quest__wrapper {
+    padding: 30px 20px;
+  }
+  .ques {
+    font-size: 20px;
+  }
+  .ques__items > div {
+    padding: 12px 15px;
+  }
+  .ques__items > div p {
+    font-size: 14px;
+  }
+} 
